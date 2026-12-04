@@ -64,7 +64,18 @@
         "d": 0.21866334509850646,
         "a": 0.25815008125172795
       },
-      "result": null
+      "result": {
+        "fthg": 1.0,
+        "ftag": 0.0,
+        "ftr": "H",
+        "y": 0,
+        "rps_raw": 0.14500108278059237,
+        "rps_cal": 0.14699625399906205,
+        "ll_raw": 0.6419098522017412,
+        "ll_cal": 0.6478171411528154,
+        "source": "odds_api_provisional",
+        "fetched_at": "2026-12-04T21:46:52.207280+00:00"
+      }
     },
     {
       "event_id": "c32e8794ff5142bb271408a42d6bc6a8",
@@ -237,5 +248,14 @@
       },
       "result": null
     }
-  ]
+  ],
+  "round_summary": {
+    "n_matches": 10,
+    "n_resolved": 1,
+    "complete": false,
+    "mean_rps_raw": 0.14500108278059237,
+    "mean_rps_cal": 0.14699625399906205,
+    "mean_ll_raw": 0.6419098522017412,
+    "mean_ll_cal": 0.6478171411528154
+  }
 }
