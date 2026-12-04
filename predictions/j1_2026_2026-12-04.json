@@ -1,0 +1,241 @@
+{
+  "schema_version": 1,
+  "league": "jpn1",
+  "season": 2026,
+  "season_label": "2026-27",
+  "round_id": "2026-12-04",
+  "generated_at": "2026-12-04T03:51:57.436069+00:00",
+  "asof": "2026-12-04T03:51:49.693205+00:00",
+  "model_version": "footy-ev-phase2-dc-tb-v1",
+  "params_hash": "ea317b1dbde414553b28ff026b02ecdc2ba3b088e5d242b6cff416d721ed3f7f",
+  "params_hash_check": {
+    "ok": true,
+    "current": "ea317b1dbde414553b28ff026b02ecdc2ba3b088e5d242b6cff416d721ed3f7f",
+    "tag": null,
+    "expected": null,
+    "note": "no phase2-preregistered-* tag found -- gate inactive until the OOS-LEAGUES/J1 confirmation run (DESIGN_PHASE2.md 5) tags one"
+  },
+  "frozen_params_source": "data/frozen_params.json (tuned 2000-2011, 2026-08-20T16:48:27)",
+  "phi": {
+    "temperature": 0.9906904896483574,
+    "phi_home": -0.020569466196345063,
+    "phi_draw": -0.0014580247176184558,
+    "n_history": 4078,
+    "warm": true,
+    "as_of_fold": "2026-11-23 00:00:00"
+  },
+  "training_window": {
+    "n_matches": 1919,
+    "n_teams": 29,
+    "from_season": 2021
+  },
+  "odds_snapshot": {
+    "files": [
+      "j1_h2h_eu_20261203T125733Z.json"
+    ],
+    "sha256": {
+      "j1_h2h_eu_20261203T125733Z.json": "ef80d460e390b5c7c224a540ab38b33af24db5e7ffc1f12704fd55c58695449d"
+    },
+    "combined_sha256": "608a20a9ef0e2cc9fb471527ab7ec19dd6046e94a40ebd9e99a970dd47177bd3"
+  },
+  "check": {
+    "ok": true,
+    "problems": []
+  },
+  "publish_gate": {
+    "ok": true,
+    "reasons": []
+  },
+  "matches": [
+    {
+      "event_id": "997eab2ac86cc2f2880afe2c5b23b328",
+      "commence_time": "2026-12-04T09:30:00+00:00",
+      "home_team": "FC Tokyo",
+      "away_team": "Kawasaki Frontale",
+      "home_id": "jpn_1:fc_tokyo",
+      "away_id": "jpn_1:kawasaki_frontale",
+      "p_raw": {
+        "h": 0.5262863344930119,
+        "d": 0.21759352051031253,
+        "a": 0.25612014499667557
+      },
+      "p_calibrated": {
+        "h": 0.5231865736497656,
+        "d": 0.21866334509850646,
+        "a": 0.25815008125172795
+      },
+      "result": null
+    },
+    {
+      "event_id": "c32e8794ff5142bb271408a42d6bc6a8",
+      "commence_time": "2026-12-05T04:00:00+00:00",
+      "home_team": "Chiba",
+      "away_team": "Kashima Antlers",
+      "home_id": "jpn_1:chiba",
+      "away_id": "jpn_1:kashima_antlers",
+      "p_raw": {
+        "h": 0.2443064503755269,
+        "d": 0.23263973514652272,
+        "a": 0.5230538144779505
+      },
+      "p_calibrated": {
+        "h": 0.23973157248584062,
+        "d": 0.2325811389120612,
+        "a": 0.5276872886020982
+      },
+      "result": null
+    },
+    {
+      "event_id": "a5fd47a7ec2e6c8376cc9c79763c7a89",
+      "commence_time": "2026-12-05T05:00:00+00:00",
+      "home_team": "Verdy",
+      "away_team": "Kyoto",
+      "home_id": "jpn_1:verdy",
+      "away_id": "jpn_1:kyoto",
+      "p_raw": {
+        "h": 0.2724569413969743,
+        "d": 0.27735592786732904,
+        "a": 0.45018713073569655
+      },
+      "p_calibrated": {
+        "h": 0.26792137804206473,
+        "d": 0.27804792992482064,
+        "a": 0.4540306920331145
+      },
+      "result": null
+    },
+    {
+      "event_id": "23fc6dbae30708d768371ade17cb97e7",
+      "commence_time": "2026-12-05T05:00:00+00:00",
+      "home_team": "Urawa Reds",
+      "away_team": "Nagoya Grampus",
+      "home_id": "jpn_1:urawa_reds",
+      "away_id": "jpn_1:nagoya_grampus",
+      "p_raw": {
+        "h": 0.4586209789744117,
+        "d": 0.26188046761853834,
+        "a": 0.27949855340705004
+      },
+      "p_calibrated": {
+        "h": 0.4549200921067938,
+        "d": 0.2633889415991144,
+        "a": 0.28169096629409174
+      },
+      "result": null
+    },
+    {
+      "event_id": "85a58bf1ad106922870f469c688e8c96",
+      "commence_time": "2026-12-05T06:00:00+00:00",
+      "home_team": "Cerezo Osaka",
+      "away_team": "Mito",
+      "home_id": "jpn_1:cerezo_osaka",
+      "away_id": "jpn_1:mito",
+      "p_raw": {
+        "h": 0.5079340083871402,
+        "d": 0.24249248630040704,
+        "a": 0.2495735053124528
+      },
+      "p_calibrated": {
+        "h": 0.5046744021140782,
+        "d": 0.24388484089752582,
+        "a": 0.2514407569883959
+      },
+      "result": null
+    },
+    {
+      "event_id": "9909cc02529f7ec891c25cffe0c509a0",
+      "commence_time": "2026-12-05T06:00:00+00:00",
+      "home_team": "V-Varen Nagasaki",
+      "away_team": "Shimizu S-Pulse",
+      "home_id": "jpn_1:v_varen_nagasaki",
+      "away_id": "jpn_1:shimizu_s_pulse",
+      "p_raw": {
+        "h": 0.4401612222838297,
+        "d": 0.2810343199745916,
+        "a": 0.2788044577415788
+      },
+      "p_calibrated": {
+        "h": 0.43632457684107256,
+        "d": 0.2827653717248753,
+        "a": 0.28091005143405207
+      },
+      "result": null
+    },
+    {
+      "event_id": "0abe5a8ab5643dfb2bff7e85719b59d2",
+      "commence_time": "2026-12-06T05:00:00+00:00",
+      "home_team": "Sanfrecce Hiroshima",
+      "away_team": "Vissel Kobe",
+      "home_id": "jpn_1:sanfrecce_hiroshima",
+      "away_id": "jpn_1:vissel_kobe",
+      "p_raw": {
+        "h": 0.45625327345476335,
+        "d": 0.270580164333848,
+        "a": 0.2731665622113887
+      },
+      "p_calibrated": {
+        "h": 0.4525395950393204,
+        "d": 0.2722163889025047,
+        "a": 0.275244016058175
+      },
+      "result": null
+    },
+    {
+      "event_id": "9b218de86e6d0c26138426f64c0624ad",
+      "commence_time": "2026-12-06T06:00:00+00:00",
+      "home_team": "Gamba Osaka",
+      "away_team": "Yokohama F. Marinos",
+      "home_id": "jpn_1:gamba_osaka",
+      "away_id": "jpn_1:yokohama_f_marinos",
+      "p_raw": {
+        "h": 0.3387184750157616,
+        "d": 0.25326881667003426,
+        "a": 0.40801270831420405
+      },
+      "p_calibrated": {
+        "h": 0.33424256155200116,
+        "d": 0.25404938205455235,
+        "a": 0.4117080563934464
+      },
+      "result": null
+    },
+    {
+      "event_id": "e5393c7990a6b35fda08024eaac72f51",
+      "commence_time": "2026-12-06T07:00:00+00:00",
+      "home_team": "Kashiwa Reysol",
+      "away_team": "Avispa Fukuoka",
+      "home_id": "jpn_1:kashiwa_reysol",
+      "away_id": "jpn_1:avispa_fukuoka",
+      "p_raw": {
+        "h": 0.5800746923855705,
+        "d": 0.24257402613064147,
+        "a": 0.177351281483788
+      },
+      "p_calibrated": {
+        "h": 0.5775656820318998,
+        "d": 0.2441763955583524,
+        "a": 0.17825792240974775
+      },
+      "result": null
+    },
+    {
+      "event_id": "0816061f0dc3656169e35cd247c66de2",
+      "commence_time": "2026-12-06T07:00:00+00:00",
+      "home_team": "Machida",
+      "away_team": "Okayama",
+      "home_id": "jpn_1:machida",
+      "away_id": "jpn_1:okayama",
+      "p_raw": {
+        "h": 0.6093732437094433,
+        "d": 0.2369507912780877,
+        "a": 0.15367596501246897
+      },
+      "p_calibrated": {
+        "h": 0.6071789867270668,
+        "d": 0.23852649450498797,
+        "a": 0.15429451876794512
+      },
+      "result": null
+    }
+  ]
+}
