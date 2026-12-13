@@ -64,7 +64,18 @@
         "d": 0.23875080540862503,
         "a": 0.5423857703425656
       },
-      "result": null
+      "result": {
+        "fthg": 1.0,
+        "ftag": 2.0,
+        "ftr": "A",
+        "y": 2,
+        "rps_raw": 0.131769563824935,
+        "rps_cal": 0.12865599082944076,
+        "ll_raw": 0.6203206408065696,
+        "ll_cal": 0.6117777773192485,
+        "source": "odds_api_provisional",
+        "fetched_at": "2026-12-13T05:28:25.766175+00:00"
+      }
     },
     {
       "event_id": "09eefccab6488b0c99f60cfcfef7c6f9",
@@ -83,7 +94,18 @@
         "d": 0.2675231430709084,
         "a": 0.5211535624201495
       },
-      "result": null
+      "result": {
+        "fthg": 3.0,
+        "ftag": 2.0,
+        "ftr": "H",
+        "y": 0,
+        "rps_raw": 0.4411417450797047,
+        "rps_cal": 0.4468059907037207,
+        "ll_raw": 1.533776802620447,
+        "ll_cal": 1.5543661166649096,
+        "source": "odds_api_provisional",
+        "fetched_at": "2026-12-13T05:28:25.766175+00:00"
+      }
     },
     {
       "event_id": "0a6acc3ba3bc55a87bf2fe5b4f1c1d1b",
@@ -102,7 +124,18 @@
         "d": 0.2812937899243993,
         "a": 0.24250865190477647
       },
-      "result": null
+      "result": {
+        "fthg": 1.0,
+        "ftag": 0.0,
+        "ftr": "H",
+        "y": 0,
+        "rps_raw": 0.1643634505299156,
+        "rps_cal": 0.16658972215743942,
+        "ll_raw": 0.7345814364331427,
+        "ll_cal": 0.7419224726812356,
+        "source": "odds_api_provisional",
+        "fetched_at": "2026-12-13T05:28:25.766175+00:00"
+      }
     },
     {
       "event_id": "3b53bb8026d2eab8abe74a6cbd8b6079",
@@ -237,5 +270,14 @@
       },
       "result": null
     }
-  ]
+  ],
+  "round_summary": {
+    "n_matches": 10,
+    "n_resolved": 3,
+    "complete": false,
+    "mean_rps_raw": 0.24575825314485178,
+    "mean_rps_cal": 0.24735056789686694,
+    "mean_ll_raw": 0.9628929599533865,
+    "mean_ll_cal": 0.9693554555551313
+  }
 }
